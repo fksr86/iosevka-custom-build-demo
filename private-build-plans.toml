@@ -1,9 +1,9 @@
 # Put your custom build plans here
 
 [buildPlans.IosevkaCustomSample]
-family = "Iosevka Sans WIde Mosaic"
+family = "Iosevka Slab Wide Mosaic"
 spacing = "wide-mosaic"
-serifs = "sans"
+serifs = "slab"
 noCvSs = true
 exportGlyphNames = false
 
